@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/childrensday/static/css/main.41a4a412.css",
+    "main.js": "/childrensday/static/js/main.3e9c22fe.js",
+    "static/js/85.d15dea4e.chunk.js": "/childrensday/static/js/85.d15dea4e.chunk.js",
+    "static/js/633.07c821b9.chunk.js": "/childrensday/static/js/633.07c821b9.chunk.js",
+    "static/js/583.65feca3b.chunk.js": "/childrensday/static/js/583.65feca3b.chunk.js",
+    "static/js/680.614e88d4.chunk.js": "/childrensday/static/js/680.614e88d4.chunk.js",
+    "static/js/213.e0ac9da7.chunk.js": "/childrensday/static/js/213.e0ac9da7.chunk.js",
+    "index.html": "/childrensday/index.html",
+    "main.41a4a412.css.map": "/childrensday/static/css/main.41a4a412.css.map",
+    "main.3e9c22fe.js.map": "/childrensday/static/js/main.3e9c22fe.js.map",
+    "85.d15dea4e.chunk.js.map": "/childrensday/static/js/85.d15dea4e.chunk.js.map",
+    "633.07c821b9.chunk.js.map": "/childrensday/static/js/633.07c821b9.chunk.js.map",
+    "583.65feca3b.chunk.js.map": "/childrensday/static/js/583.65feca3b.chunk.js.map",
+    "680.614e88d4.chunk.js.map": "/childrensday/static/js/680.614e88d4.chunk.js.map",
+    "213.e0ac9da7.chunk.js.map": "/childrensday/static/js/213.e0ac9da7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41a4a412.css",
+    "static/js/main.3e9c22fe.js"
+  ]
+}
